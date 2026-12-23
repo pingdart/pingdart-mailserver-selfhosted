@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/mailboxes/layout,_N_T_/admin/mailboxes/page,_N_T_/admin/mailboxes"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/admin/mailboxes/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9b63096da4df583cc6762ec3e1c010022ac414003f6dc876909061de4af3a3ef/$/admin/mailboxes",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/mailboxes/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "/api/rust/[...path]/route": "app/api/rust/[...path]/route.js"
+}

@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/migrations/layout,_N_T_/admin/migrations/page,_N_T_/admin/migrations"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/admin/migrations/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/f595bdcc1a9d38af7f5bf5912d0a266a70c0844265f9341a220b2f30cb9bb6af/$/admin/migrations",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/migrations/page"
+    },
+    "isFallback": false
+  }
+}

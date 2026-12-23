@@ -1,0 +1,3 @@
+module.exports=[77796,a=>{"use strict";let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/app/admin/security/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/app/admin/security/page.tsx","default");a.s(["default",0,b])},32491,a=>{"use strict";var b=a.i(77796);a.n(b)},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},77377,function(a){a.n(a.i(32491))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__1-2tr3rw79di5._.js.map

@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/resellers/layout,_N_T_/admin/resellers/page,_N_T_/admin/resellers"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/admin/resellers/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9b42851da33bb06e694af2d4ddff27a8f135295b330811f43fe20ed58159deb0/$/admin/resellers",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/resellers/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/organizations/layout,_N_T_/admin/organizations/page,_N_T_/admin/organizations"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/admin/organizations/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ac358d12542d76b117570b54d2e6be8e59508108b2d2a15874c6b1eb170b3375/$/admin/organizations",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/organizations/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/mfa/layout,_N_T_/mfa/recovery/layout,_N_T_/mfa/recovery/page,_N_T_/mfa/recovery"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/mfa/recovery/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/e25236125751eb4476800234c6cce8a3a005ee3e8cedaed99bd2187059ce331a/$/mfa/recovery",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/mfa/recovery/page"
+    },
+    "isFallback": false
+  }
+}

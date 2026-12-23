@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/routing/layout,_N_T_/admin/routing/page,_N_T_/admin/routing"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/admin/routing/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/dd998a92eab260bc3ef5e8cc7776a44b146b347d30a03a15359387b4bca784f5/$/admin/routing",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/routing/page"
+    },
+    "isFallback": false
+  }
+}

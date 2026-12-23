@@ -1,0 +1,24 @@
+[Unit]
+Description=PingDart Mail Server Web Panel (Next.js Standalone)
+After=network-online.target pingdart-api.service
+Wants=pingdart-api.service
+
+[Service]
+Type=simple
+User=pingdart
+Group=pingdart
+WorkingDirectory=/opt/pingdart-mailserver/ui
+EnvironmentFile=/etc/pingdart/mailserver.env
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=HOSTNAME=127.0.0.1
+ExecStart=/usr/bin/node /opt/pingdart-mailserver/ui/server.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/pingdart-mail /var/lib/pingdart
+
+[Install]
+WantedBy=multi-user.target
